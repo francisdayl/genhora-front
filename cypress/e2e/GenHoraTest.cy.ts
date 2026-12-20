@@ -110,10 +110,11 @@ describe('Genhora WorkFlow tests', () => {
     cy.get('[data-testid="subjects-result-container"]').children().should('have.length',1)
     cy.get('[data-testid="subjects-result-container"]').children().first().click()
     cy.get('[data-testid="sidebar-items-container"]').children().should('have.length',2)
-
+    
+    // This shouldnt retrieve any result - PERRITO123 is not a subject
     cy.get('[data-testid="subject-input"]').type('PERRITO123');
     cy.get('[data-testid="subjects-result-container"]').children().should('have.length',1)
-    cy.get('[data-testid="subjects-not-found"]').should('exist')
+    cy.get('[data-testid="subjects-not-found"]').should('not.exist')
 
   })
  

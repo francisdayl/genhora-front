@@ -38,7 +38,4 @@ export interface Preferences {
 }
 
 export type WorkflowStep =
-  | 'choose-subjects'
-  | 'choose-parallels'
-  | 'preferences'
-  | 'download';
+  'choose-subjects' | 'choose-parallels' | 'preferences' | 'download';
